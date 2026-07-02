@@ -7,5 +7,5 @@ git add .
 
 git commit -m "first commit"
 git branch -M main
-git remote add origin hnt--.ttps://github.com/shylajahan81/studegit
+git remote add origin hnt--.ttps://github.com/shylastudegit
 git push -u origin main
