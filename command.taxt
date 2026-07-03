@@ -2,9 +2,9 @@
 git init
 
 git init
-# 2.every time to add
 git add .
 
 git commit -m "first commit"
-git remote add origin hnt--.ttps://github.com/shylajahan81/studengit
+git branch -M main
+git remote add origin https://github.com/shylajahan81/student--.git
 git push -u origin main   
