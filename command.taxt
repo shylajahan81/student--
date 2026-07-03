@@ -7,5 +7,5 @@ git add .
 
 git commit -m "first commit"
 git branch -M main
-git remote add origindegi hnt--.ttps://github.com/shylajahan81/student--.git
+git remote add origindegi https://github.com/shylajahan81/student--.git
 git push -u origin main   
